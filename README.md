@@ -1,0 +1,2 @@
+The code for running redis in docker for mac:
+docker run -d --name redis-bullmq -p 6379:6379 -v redis-data:/data redis:7-alpine redis-server --appendonly yes --requirepass 12345 --maxmemory-policy noeviction
